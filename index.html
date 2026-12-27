@@ -236,34 +236,20 @@
       gap: 14px;
       margin-bottom: 20px;
     }
-    details.family-card {
+    .family-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 14px 18px;
-      transition: border-color 0.2s ease;
+      padding: 16px 18px;
     }
-    details.family-card.dlp { border-color: rgba(0, 255, 204, 0.35); }
-    details.family-card.hill { border-color: rgba(56, 189, 248, 0.35); }
-    details.family-card summary {
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+    .family-card.dlp { border-color: rgba(0, 255, 204, 0.35); }
+    .family-card.hill { border-color: rgba(56, 189, 248, 0.35); }
+    .family-head {
       font-weight: 700;
       font-size: 0.96rem;
     }
-    details.family-card summary::-webkit-details-marker { display: none; }
-    details.family-card.dlp summary { color: var(--cyan); }
-    details.family-card.hill summary { color: #38bdf8; }
-    details.family-card summary::after {
-      content: "▾";
-      font-size: 1rem;
-      transition: transform 0.2s ease;
-    }
-    details.family-card[open] summary::after { transform: rotate(180deg); }
+    .family-card.dlp .family-head { color: var(--cyan); }
+    .family-card.hill .family-head { color: #38bdf8; }
     .family-summary-sub {
       display: block;
       font-size: 0.8rem;
@@ -491,35 +477,31 @@
       <p class="section-sub">Los c&#225;lculos de carga&#8211;velocidad, p&#233;rdida de velocidad y derivados ol&#237;mpicos de VBTLab se fundamentan en 13 publicaciones revisadas por pares, separando las dos grandes familias biomec&#225;nicas del VBT.</p>
 
       <div class="family-grid">
-        <details class="family-card dlp">
-          <summary>
-            <div>
-              DLP (Derivados del Levantamiento Ol&#237;mpico)
-              <span class="family-summary-sub">Movimientos bal&#237;sticos &#8226; Velocidad Pico (PV: 1.25&#8211;1.85 m/s)</span>
-            </div>
-          </summary>
+        <div class="family-card dlp">
+          <div class="family-head">
+            DLP (Derivados del Levantamiento Ol&#237;mpico)
+            <span class="family-summary-sub">Movimientos bal&#237;sticos &#8226; Velocidad Pico (PV: 1.25&#8211;1.85 m/s)</span>
+          </div>
           <div class="family-body">
             <div>Agrupa movimientos bal&#237;sticos y ol&#237;mpicos (Arranque, Cargada, Envi&#243;n y tirones) donde la barra debe superar una altura cr&#237;tica en milisegundos.</div>
             <div><strong>&#8226; M&#233;trica clave:</strong> Velocidad Pico (PV en m/s) durante la triple extensi&#243;n.</div>
             <div><strong>&#8226; Umbral t&#233;cnico (1RM):</strong> 1.25&#8211;1.85 m/s (Snatch &#8776; 1.65 m/s, Clean &#8776; 1.45 m/s, variantes Power &#8805; 1.70 m/s).</div>
             <div><strong>&#8226; Evidencia:</strong> Gourgoulis (2009), Harbili (2012), Nagao (2019), Suchomel (2015, 2024) y Soriano (2024).</div>
           </div>
-        </details>
+        </div>
 
-        <details class="family-card hill">
-          <summary>
-            <div>
-              Ley de Hill (Fuerza Tradicional)
-              <span class="family-summary-sub">Fuerza tradicional (Hill, 1938) &#8226; VMP (0.15&#8211;0.35 m/s)</span>
-            </div>
-          </summary>
+        <div class="family-card hill">
+          <div class="family-head">
+            Ley de Hill (Fuerza Tradicional)
+            <span class="family-summary-sub">Fuerza tradicional (Hill, 1938) &#8226; VMP (0.15&#8211;0.35 m/s)</span>
+          </div>
           <div class="family-body">
             <div>Basada en la ecuaci&#243;n hiperb&#243;lica fuerza&#8211;velocidad de A. V. Hill (1938): a mayor carga relativa (%1RM), menor velocidad de acortamiento muscular y mayor tiempo bajo tensi&#243;n.</div>
             <div><strong>&#8226; M&#233;trica clave:</strong> Velocidad Media Propulsiva (VMP en m/s), descartando la fase de frenado final.</div>
             <div><strong>&#8226; Umbral de 1RM:</strong> 0.15&#8211;0.35 m/s (Sentadilla &#8776; 0.30, Front Squat &#8776; 0.32, Press Banca &#8776; 0.17, Peso Muerto &#8776; 0.15, Hip Thrust &#8776; 0.24, Press Militar &#8776; 0.20).</div>
             <div><strong>&#8226; Evidencia:</strong> Hill (1938), Gonz&#225;lez-Badillo &amp; S&#225;nchez-Medina (2010), Mart&#237;nez-Cava (2019), Benavides-Ubric (2020) y Nieto-Acevedo (2023).</div>
           </div>
-        </details>
+        </div>
       </div>
 
       <div class="science-filters" role="tablist" aria-label="Filtrar estudios cient&#237;ficos">
